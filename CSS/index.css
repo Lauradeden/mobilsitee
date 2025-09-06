@@ -1,0 +1,50 @@
+h1 {
+  margin-left: 1em;
+  margin-bottom: 1.5em;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+p {
+  margin-left: 1em;
+  padding-bottom: 1.5em;
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: larger;
+}
+img {
+  width: 70%; /* Halverer billedets bredde i forhold til containeren */
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centrerer vandret */
+}
+
+h2 {
+  font-family: "Cormorant", serif;
+
+  font-weight: 600;
+  font-style: normal;
+  margin-left: 0.5em;
+  background-color: #9955fa;
+}
+dl {
+  margin-left: 1em;
+  padding-bottom: 1.5em;
+  font-family: "Cormorant", serif;
+
+  font-weight: 400;
+  font-style: normal;
+  font-size: larger;
+}
+.cta-button {
+  display: inline-block;
+  background-color: #5a80fa;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin: 1em;
+}

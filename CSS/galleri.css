@@ -1,0 +1,29 @@
+h1 {
+  margin-left: 1em;
+  margin-bottom: 1.5em;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+h2 {
+  background-color: #9955fa;
+  font-family: "Cormorant", serif;
+  font-weight: 600;
+  font-style: normal;
+  margin-left: 0.5em;
+}
+p {
+  margin-left: 1em;
+  padding-bottom: 1.5em;
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: larger;
+}
+img {
+  width: 70%; /* Halverer billedets bredde i forhold til containeren */
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centrerer vandret */
+  padding: 1em;
+}
